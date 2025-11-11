@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive - Catálogo de Veículos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="catalog-page">
+    <header class="main-header">
+        <div class="container nav-content">
+            <div class="logo"><a href="index.html"><i class="fas fa-car"></i> AutoDrive</a></div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="catalogo.html" class="active">Catálogo</a>
+                <a href="comparar.html">Comparar</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Encontre seu Próximo Carro</h1>
+
+            <section class="search-filters">
+                <div class="search-field">
+                    <input type="text" placeholder="Buscar por nome ou modelo do carro...">
+                </div>
+                <div class="filter-group">
+                    <select name="marca">
+                        <option value="">Todas as Marcas</option>
+                        <option value="Chevrolet">Chevrolet</option>
+                        <option value="Fiat">Fiat</option>
+                        <option value="Jeep">Jeep</option>
+                        <option value="Volkswagen">Volkswagen</option>
+                        <option value="Hyundai">Hyundai</option>
+                        <option value="Toyota">Toyota</option>
+                    </select>
+                    <select name="tipo">
+                        <option value="">Todos os Tipos</option>
+                        <option value="Sedan">Sedan</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Picape">Picape</option>
+                        <option value="Hatch">Hatch</option>
+                    </select>
+                    <select name="preco">
+                        <option value="">Todas as Faixas</option>
+                        <option value="ate-80000">Até R$ 80.000</option>
+                        <option value="80000-120000">R$ 80.000 - R$ 120.000</option>
+                        <option value="120000-160000">R$ 120.000 - R$ 160.000</option>
+                        <option value="acima-160000">Acima de R$ 160.000</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="car-grid" id="car-listings">
+                <!-- Os carros serão renderizados aqui via JavaScript -->
+            </section>
+        </div>
+    </main>
+    
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 AutoDrive - Tecnologia em Mobilidade</p>
+            <p class="mt-2">Av. das Automóveis, 1234 - São Paulo, SP | Tel: (11) 3456-7890</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
